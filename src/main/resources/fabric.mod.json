@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "chunkbiome",
+  "version": "${version}",
+  "name": "ChunkBiome",
+  "description": "Set or reset the biome of the chunk(s) under the player's feet, with permission node support.",
+  "authors": [
+    "chunkbiome"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.chunkbiome.ChunkBiomeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "commands.chunkbiome.help.line1": "ChunkBiome commands:",
+  "commands.chunkbiome.help.line2": "/chunkbiome set <biome> [chunkRadius] - Set the biome of the chunk(s) around you",
+  "commands.chunkbiome.help.line3": "/chunkbiome reset [chunkRadius] - Restore natural biomes in the chunk(s) around you",
+  "commands.chunkbiome.help.line4": "/chunkbiome query - Show the biome at your feet",
+  "commands.chunkbiome.set.success": "Set biome to %s in %s chunk(s) (%s biome cells changed)",
+  "commands.chunkbiome.reset.success": "Reset %s chunk(s) to natural biomes (%s biome cells changed)",
+  "commands.chunkbiome.query.success": "Biome at your feet: %s"
+}
