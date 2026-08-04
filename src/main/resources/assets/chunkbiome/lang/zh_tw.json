@@ -1,0 +1,9 @@
+{
+  "commands.chunkbiome.help.line1": "ChunkBiome 指令:",
+  "commands.chunkbiome.help.line2": "/chunkbiome set <生物群系> [區塊半徑] - 設定你周圍區塊的生物群系",
+  "commands.chunkbiome.help.line3": "/chunkbiome reset [區塊半徑] - 恢復你周圍區塊的自然生物群系",
+  "commands.chunkbiome.help.line4": "/chunkbiome query - 查看你腳下的生物群系",
+  "commands.chunkbiome.set.success": "已將生物群系設定為 %s（%s 個區塊，%s 個生物群系單元）",
+  "commands.chunkbiome.reset.success": "已恢復 %s 個區塊（%s 個生物群系單元）的自然生物群系",
+  "commands.chunkbiome.query.success": "你腳下的生物群系: %s"
+}

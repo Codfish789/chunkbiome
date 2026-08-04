@@ -1,0 +1,9 @@
+{
+  "commands.chunkbiome.help.line1": "ChunkBiome 명령어:",
+  "commands.chunkbiome.help.line2": "/chunkbiome set <생물군계> [청크 반경] - 주변 청크의 생물군계를 설정합니다",
+  "commands.chunkbiome.help.line3": "/chunkbiome reset [청크 반경] - 주변 청크의 생물군계를 자연 상태로 되돌립니다",
+  "commands.chunkbiome.help.line4": "/chunkbiome query - 발밑의 생물군계를 표시합니다",
+  "commands.chunkbiome.set.success": "생물군계를 %s(으)로 설정했습니다 (청크 %s개, 생물군계 셀 %s개)",
+  "commands.chunkbiome.reset.success": "청크 %s개를 자연 생물군계로 되돌렸습니다 (생물군계 셀 %s개)",
+  "commands.chunkbiome.query.success": "발밑의 생물군계: %s"
+}

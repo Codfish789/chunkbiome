@@ -1,0 +1,9 @@
+{
+  "commands.chunkbiome.help.line1": "ChunkBiome コマンド:",
+  "commands.chunkbiome.help.line2": "/chunkbiome set <バイオーム> [チャンク半径] - 周囲のチャンクのバイオームを設定します",
+  "commands.chunkbiome.help.line3": "/chunkbiome reset [チャンク半径] - 周囲のチャンクのバイオームを自然の状態に戻します",
+  "commands.chunkbiome.help.line4": "/chunkbiome query - 足元のバイオームを表示します",
+  "commands.chunkbiome.set.success": "バイオームを %s に設定しました（チャンク %s 個、バイオームセル %s 個）",
+  "commands.chunkbiome.reset.success": "%s 個のチャンクを自然のバイオームに戻しました（バイオームセル %s 個）",
+  "commands.chunkbiome.query.success": "足元のバイオーム: %s"
+}
