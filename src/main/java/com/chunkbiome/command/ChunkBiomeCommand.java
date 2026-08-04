@@ -66,8 +66,7 @@ public final class ChunkBiomeCommand {
                 "commands.chunkbiome.set.success",
                 biomeName(biome),
                 chunks.size(),
-                totalChanged,
-                chunkRadius), true);
+                totalChanged), true);
         return changed;
     }
 
@@ -86,8 +85,7 @@ public final class ChunkBiomeCommand {
         source.sendSuccess(() -> Component.translatable(
                 "commands.chunkbiome.reset.success",
                 chunks.size(),
-                totalChanged,
-                chunkRadius), true);
+                totalChanged), true);
         return changed;
     }
 

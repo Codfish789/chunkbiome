@@ -3,7 +3,7 @@
   "commands.chunkbiome.help.line2": "/chunkbiome set <生物群系> [区块半径] - 设置你周围区块的生物群系",
   "commands.chunkbiome.help.line3": "/chunkbiome reset [区块半径] - 恢复你周围区块的自然生物群系",
   "commands.chunkbiome.help.line4": "/chunkbiome query - 查看你脚下的生物群系",
-  "commands.chunkbiome.set.success": "已将 %s 区块（共 %s 个区块，%s 个生物群系单元）设置为 %s",
-  "commands.chunkbiome.reset.success": "已恢复 %s 个区块（共 %s 个生物群系单元）的自然生物群系",
+  "commands.chunkbiome.set.success": "已将生物群系设置为 %s（%s 个区块，%s 个生物群系单元）",
+  "commands.chunkbiome.reset.success": "已恢复 %s 个区块（%s 个生物群系单元）的自然生物群系",
   "commands.chunkbiome.query.success": "你脚下的生物群系: %s"
 }
