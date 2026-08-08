@@ -13,7 +13,10 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.biome.BiomeResolver;
+import net.minecraft.world.level.biome.BiomeSource;
+import net.minecraft.world.level.biome.Climate;
 import net.minecraft.world.level.chunk.ChunkAccess;
+import net.minecraft.world.level.chunk.ChunkGenerator;
 import net.minecraft.world.level.chunk.LevelChunk;
 import net.minecraft.world.level.levelgen.structure.BoundingBox;
 
@@ -44,11 +47,17 @@ public final class BiomeChunkEditor {
         LevelChunk chunk = level.getChunk(chunkPos.x(), chunkPos.z());
         chunks.add(chunk);
         BoundingBox box = chunkBox(level, chunkPos);
+
+        // Recompute every biome cell from the world generator's noise biome source,
+        // which is deterministic for the world seed (randomState sampler).
+        BiomeSource biomeSource = level.getChunkSource().getGenerator().getBiomeSource();
+        Climate.Sampler sampler = level.getChunkSource().randomState().sampler();
+
         MutableInt changed = new MutableInt();
-        BiomeResolver resolver = (qx, qy, qz, sampler) -> {
+        BiomeResolver resolver = (qx, qy, qz, ignored) -> {
             if (box.isInside(QuartPos.toBlock(qx), QuartPos.toBlock(qy), QuartPos.toBlock(qz))) {
                 changed.increment();
-                return level.getUncachedNoiseBiome(QuartPos.toBlock(qx), QuartPos.toBlock(qy), QuartPos.toBlock(qz));
+                return biomeSource.getNoiseBiome(QuartPos.toBlock(qx), QuartPos.toBlock(qy), QuartPos.toBlock(qz), sampler);
             }
             return chunk.getNoiseBiome(qx, qy, qz);
         };
