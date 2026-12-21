@@ -51,3 +51,10 @@ The built jar is at `build/libs/chunkbiome-<version>.jar`. Requires Fabric API
 - Server-side mod, works on dedicated servers and single player (LAN).
 - Minecraft 26.2 ships unobfuscated; this project uses the modern
   `net.fabricmc.fabric-loom` (no-remap) plugin without a mappings dependency.
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+ChunkBiome is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc).
+See [LICENSE](LICENSE) for the full text.
